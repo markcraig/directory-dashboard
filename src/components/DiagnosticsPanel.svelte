@@ -1,5 +1,13 @@
 <script lang="ts">
   import { directoryState, auditLog } from '@/lib/stores';
+  import type { DirectoryState } from '@/lib/types';
+
+  // Provide a safe initial value so `collectIssues` never sees `undefined`
+  let state: DirectoryState = {
+    entries: [],
+    filtered: [],
+    selectedId: undefined
+  };
 
   $: state = $directoryState;
 

@@ -147,7 +147,7 @@
               class="pill-toggle {showRawJson ? 'is-active' : ''}"
               on:click={() => (showRawJson = !showRawJson)}
             >
-              <span class="button-icon">{} </span>
+              <span class="button-icon">{'{}'} </span>
               <span>{showRawJson ? 'Hide' : 'Show'} JSON</span>
             </button>
           </div>

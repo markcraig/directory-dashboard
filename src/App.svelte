@@ -36,7 +36,7 @@
 </script>
 
 <AuthGate>
-  <Toolbar {entries}={state.entries}>
+  <Toolbar entries={state.entries}>
     <main class="surface surface--main">
       <EntriesTable entries={state.entries} />
       <div class="column" style="gap: 10px">
