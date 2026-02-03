@@ -1,0 +1,32 @@
+{
+  "result": [
+    {
+      "_id": "dc=com/dc=example",
+      "_rev": "724bddc1-a3d1-3d8d-b43c-ae7f3fa6954f",
+      "objectClass": ["domain", "top"],
+      "dc": "example"
+    },
+    {
+      "_id": "dc=com/dc=example/ou=People/uid=abarnes",
+      "_rev": "b906e001-baa0-3183-9007-514f2229dbc6",
+      "objectClass": ["person", "inetOrgPerson", "organizationalPerson", "posixAccount"],
+      "cn": ["Alice Barnes"],
+      "sn": ["Barnes"],
+      "uid": ["abarnes"],
+      "mail": ["abarnes@example.com"],
+      "description": ["Sample person object from example-com.json"]
+    },
+    {
+      "_id": "dc=com/dc=example/ou=Groups/cn=Directory%20Administrators",
+      "_rev": "54ce532a-c965-3f72-9733-aaa7026b1fec",
+      "objectClass": ["groupOfUniqueNames", "top"],
+      "cn": ["Directory Administrators"],
+      "ou": ["Groups"],
+      "uniqueMember": [
+        "dc=com/dc=example/ou=People/uid=kvaughan",
+        "dc=com/dc=example/ou=People/uid=rdaugherty",
+        "dc=com/dc=example/ou=People/uid=hmiller"
+      ]
+    }
+  ]
+}
